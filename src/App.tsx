@@ -27,7 +27,7 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'instant' });
     setCurrentView(view);
     if (window.history.state?.view !== view) {
-      window.history.pushState({ view }, '', `#${view}`);
+      window.history.pushState({ view }, '', window.location.pathname);
     }
   }, []);
 
@@ -37,7 +37,7 @@ export default function App() {
 
     // Replace current history entry with initial view
     if (!window.history.state?.view) {
-      window.history.replaceState({ view: 'landing' }, '', '#landing');
+      window.history.replaceState({ view: 'landing' }, '', window.location.pathname);
     }
 
     const handlePopState = (event: PopStateEvent) => {
