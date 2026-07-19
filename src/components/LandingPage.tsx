@@ -371,10 +371,10 @@ export function LandingPage({ onGetStarted, onViewPlans, onSymptomChecker, onHea
                 <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-3">Upcoming Health Events</h2>
                 <p className="text-slate-600 dark:text-slate-400 text-lg">Stay connected with our latest health campaigns, free checkup drives, and expert-led webinars.</p>
               </div>
-              <a className="group flex items-center gap-2 text-primary font-bold hover:text-primary-dark transition-colors" href="#" onClick={onUpcoming}>
+              <button className="group flex items-center gap-2 text-primary font-bold hover:text-primary-dark transition-colors bg-transparent border-0 cursor-pointer p-0" onClick={onUpcoming}>
                 View Full Calendar
                 <span className="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
-              </a>
+              </button>
             </div>
             {/* Calendar and Events Grid - Simplified for brevity */}
             <CalendarSection />

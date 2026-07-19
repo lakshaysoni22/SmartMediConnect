@@ -155,14 +155,14 @@ export function Footer({ onSecurity, onNavigate, onAboutUs, onUpcoming, showCont
                   </button>
                 </li>
                 <li>
-                  <a href="#" className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors">
+                  <button className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors bg-transparent border-0 p-0 cursor-pointer">
                     Careers
-                  </a>
+                  </button>
                 </li>
                 <li>
-                  <a href="#" className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors">
+                  <button className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors bg-transparent border-0 p-0 cursor-pointer">
                     Press
-                  </a>
+                  </button>
                 </li>
                 <li>
                   <button 
@@ -180,14 +180,14 @@ export function Footer({ onSecurity, onNavigate, onAboutUs, onUpcoming, showCont
               <h3 className="text-sm font-bold text-slate-900 dark:text-white mb-4 uppercase tracking-wider">Legal</h3>
               <ul className="space-y-3">
                 <li>
-                  <a href="#" className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors">
+                  <button className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors bg-transparent border-0 p-0 cursor-pointer">
                     Privacy Policy
-                  </a>
+                  </button>
                 </li>
                 <li>
-                  <a href="#" className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors">
+                  <button className="text-sm text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors bg-transparent border-0 p-0 cursor-pointer">
                     Terms of Service
-                  </a>
+                  </button>
                 </li>
                 <li>
                   <button 
